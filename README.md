@@ -78,6 +78,23 @@ The dashboard provides automatically updated quality management indicators:
 - Category distribution
 - Detection stage distribution
 
+## Project Screenshots
+
+### Automation Workflow
+![Workflow](screenshots/workflow.png)
+
+### Defect Reporting Form
+![Form](screenshots/defect_form.png)
+
+### Defect Register
+![Register](screenshots/defect_register.png)
+
+### Analytics Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Email Notification — Redacted Illustration
+![Email Alert](screenshots/email_alert.png)
+
 ## Demonstration Results
 
 The prototype was tested using nine synthetic industrial defect records.
